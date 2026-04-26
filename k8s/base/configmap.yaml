@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: taskflow-config
+  namespace: taskflow
+data:
+  ENVIRONMENT: "production"
+  ALLOWED_HOSTS: '["taskflow.example.com"]'
+  ALLOWED_ORIGINS: '["https://taskflow.example.com"]'
+  ACCESS_TOKEN_EXPIRE_MINUTES: "60"
+  REFRESH_TOKEN_EXPIRE_DAYS: "7"
+  LOG_LEVEL: "INFO"
